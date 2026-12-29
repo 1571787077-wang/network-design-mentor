@@ -1,0 +1,4 @@
+interface:
+  display_name: "深度学习网络设计导师"
+  short_description: "从需求到验收分六阶段推导网络，每阶段等你理解并确认后再继续"
+  default_prompt: "请用 $network-design-mentor 引导我设计深度学习网络，从需求开始，每阶段等我理解并明确确认后再继续。"
