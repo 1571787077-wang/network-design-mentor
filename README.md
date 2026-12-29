@@ -2,19 +2,27 @@
 
 一个适用于深度学习网络设计和精简的中文 Agent Skill。每个阶段先讨论一个关键判断，解释具体样本和证据，等使用者理解并确认后才进入下一阶段。
 
-## 开始使用
+## 在 Codex 里一行安装
 
-- **Codex**　下载 [network-design-mentor.zip](network-design-mentor.zip)，将内含的 network-design-mentor 文件夹解压到用户目录下的 `.agents/skills/`，或当前项目的 `.agents/skills/`。安装包包含技能正文和 Codex 界面配置。
-- **Claude Code**　将同一个文件夹放入用户目录下的 `.claude/skills/`，输入 `/network-design-mentor`。
-- **其他 AI**　上传 [跨 AI 通用指令](portable-prompt.md) 或把全文粘贴到新对话，请模型遵循指令。具体效果取决于模型和平台。
-- **直接阅读**　[SKILL.md](SKILL.md) 包含完整流程，无需运行脚本。
+将下面这一行发给 Codex。安装器会把技能子目录装入本机，无需手动下载 ZIP。
 
-在 Codex 中可以这样开始。
+```text
+$skill-installer 请安装 https://github.com/1571787077-wang/network-design-mentor/tree/main/network-design-mentor
+```
+
+安装成功后，在下一轮对话中输入下面的内容，补上自己的任务。如果已安装同名技能，可以直接调用。
 
 ```text
 $network-design-mentor
 请从第一阶段引导我设计深度学习网络。我的任务是……
 ```
+
+## 手动安装与跨平台使用
+
+- **Codex**　下载 [network-design-mentor.zip](network-design-mentor.zip)，将内含的 network-design-mentor 文件夹解压到用户目录下的 `.agents/skills/`，或当前项目的 `.agents/skills/`。安装包包含技能正文和 Codex 界面配置。
+- **Claude Code**　将同一个文件夹放入用户目录下的 `.claude/skills/`，输入 `/network-design-mentor`。
+- **其他 AI**　上传 [跨 AI 通用指令](portable-prompt.md) 或把全文粘贴到新对话，请模型遵循指令。具体效果取决于模型和平台。
+- **直接阅读**　[SKILL.md](network-design-mentor/SKILL.md) 包含完整流程，无需运行脚本。
 
 ## 六个阶段
 
